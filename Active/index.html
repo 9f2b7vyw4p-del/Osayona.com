@@ -6,18 +6,27 @@
   <title>Osayona</title>
   <style>
     html,body{margin:0;height:100%;background:#000}
-    img{
+    picture,img{
       display:block;
       width:100vw;
       height:100vh;
       height:100dvh;
+    }
+    img{
       object-fit:cover;
       object-position:center bottom;
     }
     @media (orientation: portrait){
-      img{display:none}
+      img{
+        object-position:center center;
+      }
     }
   </style>
 </head>
-<body><img src="image.jpeg" alt=""></body>
+<body>
+  <picture>
+    <source media="(orientation: portrait)" srcset="potrait.jpeg">
+    <img src="image.jpeg" alt="">
+  </picture>
+</body>
 </html>
