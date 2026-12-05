@@ -4,7 +4,7 @@ export default {
 
     if (url.pathname === "/notes" || url.pathname === "/cv" || url.pathname === "/notes/" || url.pathname === "/cv/") {
       const targetUrl = new URL(request.url);
-      targetUrl.hostname = "www.osayona.com";
+      targetUrl.hostname = "osayona.com";
 
       const forwardedRequest = new Request(targetUrl.toString(), request);
       return fetch(forwardedRequest);
