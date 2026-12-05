@@ -1,0 +1,11 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "osayona-com",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./"
+  },
+  "observability": {
+    "enabled": true
+  }
+}
