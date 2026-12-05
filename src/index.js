@@ -2,7 +2,7 @@ export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
 
-    if (url.pathname === "/notes*" || url.pathname.startsWith("/notes/") || url.pathname === "/cv*" || url.pathname.startsWith("/cv/")) {
+    if (url.pathname === "/notes" || url.pathname === "/cv" || url.pathname === "/notes/" || url.pathname === "/cv/") {
       const targetUrl = new URL(request.url);
       targetUrl.hostname = "www.osayona.com";
 
